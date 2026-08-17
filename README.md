@@ -1,3 +1,5 @@
+
+
 # ReagentNativeDemo
 A demo of how to make reagent work with react native
 
@@ -6,4 +8,4 @@ A demo of how to make reagent work with react native
 3. npm install
 4. cd reagentnative
 5. lein cljsbuild auto
-6. run the xcode project
+6. run the xcode project (after starting the packager with `npm start` in the `AwesomeProject` directory)
